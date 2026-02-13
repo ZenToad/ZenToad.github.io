@@ -1,0 +1,7 @@
+title: Indie Game Programming
+description: Game dev notes, experiments, and engine work.
+baseurl: ""
+url: "https://www.indiegameprogramming.com"
+
+markdown: kramdown
+highlighter: rouge
