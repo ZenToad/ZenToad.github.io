@@ -4,6 +4,8 @@ title: Why choose odin-lang?
 author: Timothy M. Wright
 ---
 
+# Why Choose odin-lang?
+
 ## TL;DR
 
 Odin is a modern systems programming language designed as a practical replacement for C. It keeps what makes C powerful manual memory management, predictable data layouts, no hidden runtime, and close-to-the-metal control while removing many of the historical pain points. There are no header/source splits, no textual include system, no preprocessor macros, fewer implicit conversions, clearer type semantics, built-in testing, and a simpler compilation model. It also avoids the complexity explosion of C++ by deliberately leaving out features like operator overloading, template metaprogramming, exceptions, and large abstraction frameworks.
